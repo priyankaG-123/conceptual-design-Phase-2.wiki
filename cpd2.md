@@ -38,7 +38,7 @@
 * Use of standard parts
 * Cost
 
-| ### Objectives |### Weightage |
+|  Objectives | Weightage |
 |------------|-----------|
 |Safety | 8|
 |Ease of use |7|
@@ -57,4 +57,32 @@
 |+score|13|0|8|---|
 |-score|21|14|19|---|
 |Total|-8|-14|-11|---|
+
+
+The best concept selected is **Concept 4**
+### Justification
+|Design Idea No|Objectives|Score|Justification|
+|---------------|----------|---------|-----|
+|1. |Safety|5| The machine has laser which can burn skin|
+||Ease of use|9|Laser machine is very fast and precise|
+||Portability|5| It is very heavy|
+||Use of stranded parts|9|laser is a costly and standard parts are required make the machine|
+||Cost|4|Parts of the machine are expensive|
+|2.|Safety|8|Its has safety levers|
+||Ease of use|6|Rigid parts hard to move|
+||Portability|6|Heavy parts are used|
+||Use of standard parts | 7|It has efficient components|
+||Cost|6|Expensive components are used|
+|3.| Safety|9|It has all harmful part|
+||Ease of use|7|Automatic easily handled|
+||Portability|6|heavy Printing Component|
+||Use of Standard Parts|5|Printing Parts and ink  can be used|
+||Cost|8|Components are cheap|
+|4.|Safety|8|This machine is automated and programmed so safe to use|
+||Ease of use | 8| Easy handling device|
+||Portability|6|not much heavy|
+||Use of standard parts|8|Safe and durable parts are used|
+||Cost|8|It is cost efficient|
+
+
                       

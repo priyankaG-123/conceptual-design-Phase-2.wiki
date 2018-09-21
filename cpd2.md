@@ -29,7 +29,7 @@
 ### Pen Plotter 
  ![e](https://user-images.githubusercontent.com/42574509/45894884-5b368a80-bded-11e8-9aa0-b882b0ad1c6b.jpg)
 * The pen plotter is used for vector graphics.
-*It uses bipolar coordination using a pen
+* It uses bipolar coordination using a pen
 
 
                       

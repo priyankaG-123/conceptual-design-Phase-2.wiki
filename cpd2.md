@@ -12,7 +12,7 @@
 
 
 ## Design 2
-### Pattern engraving
+### Pattern Engraving
 ![ee](https://user-images.githubusercontent.com/42574509/45889794-efe5bc00-bdde-11e8-9be1-7a77e4f039a1.jpg)
 * Pattern Engraving machine incises designs onto a hard surface
 * It engraves grooves or characters into the surface
@@ -21,6 +21,11 @@
 
 
 ## Design 3 
-### Screen printing
-        
+### Screen Printing
+ ![eeeee](https://user-images.githubusercontent.com/42574509/45890593-fc6b1400-bde0-11e8-813e-885366c41b34.jpg)
+* Screen Printing is a technique of transferring ink onto a substrate.   
+* Screen printing prints the design on cylinder.
+## Design 4
+### Pen Plotter 
+  
                       

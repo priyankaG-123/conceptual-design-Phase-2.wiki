@@ -66,7 +66,7 @@ The best concept selected is **Concept 4**
 |1. |Safety|5| The machine has laser which can burn skin|
 ||Ease of use|9|Laser machine is very fast and precise|
 ||Portability|5| It is very heavy|
-||Use of stranded parts|9|laser is a costly and standard parts are required make the machine|
+||Use of stranded parts|9|Laser is a costly and standard parts are required make the machine|
 ||Cost|4|Parts of the machine are expensive|
 |2.|Safety|8|Its has safety levers|
 ||Ease of use|6|Rigid parts hard to move|

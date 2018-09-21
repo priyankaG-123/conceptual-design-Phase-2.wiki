@@ -44,6 +44,17 @@
 |Ease of use |7|
 |Portability|6|
 |Use of standard parts|6|
-|cost|7|
+|Cost|7|
 
+### PUGH Chart
+| Objectives | Design Idea 1| Design Idea 2 | Design Idea 3 | Design Idea 4 |
+|------------|--------------|---------------|---------------|---------------|
+|Safety  | -| 0  |  + | Datum|
+| Ease of Use| +| - | - | Datum |
+| Portability|-|0|-| Datum |
+|Use of Standard Parts |+ |0|-|Datum|
+|Cost|-|-|0|Datum|
+|+score|13|0|8|---|
+|-score|21|14|19|---|
+|Total|-8|-14|-11|---|
                       

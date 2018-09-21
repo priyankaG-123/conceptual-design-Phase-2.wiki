@@ -31,5 +31,19 @@
 * The pen plotter is used for vector graphics.
 * It uses bipolar coordination using a pen
 
+### Below are the the identified and prioritized objectives
+*  Safety 
+* Ease of use
+* Portability
+* Use of standard parts
+* Cost
+
+| ### Objectives |### Weightage |
+|------------|-----------|
+|Safety | 8|
+|Ease of use |7|
+|Portability|6|
+|Use of standard parts|6|
+|cost|7|
 
                       

@@ -82,7 +82,7 @@ The best concept selected is **Concept 4**
 ||Ease of use | 8| Easy handling device|
 ||Portability|6|not much heavy|
 ||Use of standard parts|8|Safe and durable parts are used|
-||Cost|8|It is cost efficient|
+||Cost|8|It has cheap and easily available parts |
 
 
                       
